@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Screen Guard Checker</string>
+    <string name="intro">Check whether your screen protector’s black border covers part of your display.</string>
+    <string name="how_it_works">Follow a bright outline around your screen, then move it inward until you can see the whole line.</string>
+    <string name="coming_next">The outline test is coming next.</string>
+</resources>

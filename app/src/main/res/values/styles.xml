@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.ScreenGuardChecker" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#7FE7CE</item>
+        <item name="android:windowBackground">#101417</item>
+    </style>
+</resources>
