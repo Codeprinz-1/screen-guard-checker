@@ -1,6 +1,17 @@
 <resources>
     <string name="app_name">Screen Guard Checker</string>
-    <string name="intro">Check whether your screen protector’s black border covers part of your display.</string>
-    <string name="how_it_works">Follow a bright outline around your screen, then move it inward until you can see the whole line.</string>
-    <string name="coming_next">The outline test is coming next.</string>
+    <string name="home_title">Check your screen edges.</string>
+    <string name="intro">See if your screen protector covers any part of your display.</string>
+    <string name="start_test">Start edge check</string>
+    <string name="outline_hint">Can you see all four edge lines?</string>
+    <string name="edge_guidance">Check the top, bottom, left and right edges. Ignore gaps at rounded corners or camera cutouts.</string>
+    <string name="edges_visible">Yes, all four</string>
+    <string name="edges_missing">Some are missing</string>
+    <string name="result_clear">Edges look clear</string>
+    <string name="result_clear_detail">Your screen protector appears to leave the display edges unobstructed.</string>
+    <string name="result_possible">Possible coverage</string>
+    <string name="result_possible_detail">Your screen protector may be covering the edges, reducing how much of your display you can see. Consider a better fit for your phone.</string>
+    <string name="check_again">Check again</string>
+    <string name="done">Done</string>
+    <string name="fullscreen_required">Open full screen to check the edges.</string>
 </resources>
