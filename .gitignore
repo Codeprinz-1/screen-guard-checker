@@ -7,5 +7,6 @@ local.properties
 .DS_Store
 *.jks
 *.keystore
+keystore.properties
 /work/
 __pycache__/
